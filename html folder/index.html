@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emergency Hotline</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-blue-950 via-blue-900 to-blue-800 text-white">
+
+<!-- Navbar -->
+<nav class="flex justify-between items-center px-4 py-4 bg-white backdrop-blur-md fixed w-full z-50">
+  <div class="flex items-center gap-3">
+    <img src="../assets/logo.png" alt="Logo" class="w-10 mx-auto mb-2">
+    <div>
+      <div class="font-bold text-[#006747] text-lg">Emergency<br> Service</div>
+      
+    </div>
+  </div>
+  <div class="flex gap-4 items-center text-black p-4 rounded-lg">
+    <div class="flex items-center gap-1"><span id="heartCount">0</span><span>❤️</span></div>
+    <div class="flex items-center gap-1"><span id="coinCount">100</span><span><img  src="../assets/coin.png" alt="" class="w-5 mx-auto mb-1"></span></div>
+    <div class="flex justify-center items-center gap-1 text-white bg-[#006747] w-[70px] h-[30px] p-4 rounded-lg"><span id="copyCount">0</span><span>Copy</span></div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="pt-32 flex flex-col items-center text-center px-6 py-10 bg-gradient-to-b from-[#013223] via-[#006747] to-[#013223] ">
+  <img src="../assets/logo.png" alt="" class="w-20">
+  <h1 class="text-4xl font-bold mb-2">Emergency Service Directory.</h1>
+  <p class="text-lg text-blue-200">Find verified emergency hotlines for Bangladesh. Tap Copy to save or Call to log it.</p>
+</section>
+
+<!-- Main Section -->
+<main class="px-6 bg-[#f5fff6] grid grid-cols-1 lg:grid-cols-3 gap-6 mb-12">
+  <!-- Cards -->
+  <section class=" bg-white  lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-4" id="cardsContainer">
+    <!-- Cards dynamically added -->
+  </section>
+  
+  <!-- History -->
+  <section class="bg-white text-black rounded-lg p-4 shadow-lg">
+    <div class="flex justify-between items-center mb-2">
+      <h2 class="font-bold text-lg">📜 Call History</h2>
+      <button id="clearHistory" class="bg-red-500 text-white px-3 py-1 rounded hover:bg-red-600 transition">Clear History</button>
+    </div>
+    <ul id="historyList" class="list-disc pl-5 max-h-[400px] overflow-y-auto"></ul>
+  </section>
+</main>
+
+<script src="./java script folder/script.java"></script>
+</body>
+</html>
